@@ -1,0 +1,23 @@
+
+# Ambiente virtual Python
+.venv/
+venv/
+
+# Cache e arquivos temporários
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Configurações locais
+.env
+.vscode/
+
+# Dados locais - não enviar ao GitHub
+data/raw/*
+data/trusted/*
+!data/raw/.gitkeep
+!data/trusted/.gitkeep
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
